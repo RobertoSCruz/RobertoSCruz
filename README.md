@@ -15,17 +15,6 @@ Linguagens: Python · JavaScript · Java · HTML · CSS/SCSS <br> Dados: Excel a
 🚀 Projetos em destaque
 <!-- EDITE: troque os links e descrições pelos seus projetos reais -->
 🔧 App de Manutenção de Veículos
-
-Aplicativo para controle de odômetro e histórico de manutenções de veículos, com lembretes do que precisa ser feito e quando. Tecnologias: <!-- EDITE: ex. JavaScript, HTML, CSS --> 🔗 Repositório · Demo
-
-📌 Projeto 2
-
-Uma linha dizendo qual problema resolve. Tecnologias: Python, ... 🔗 Repositório
-
-📌 Projeto 3
-
-Uma linha dizendo qual problema resolve. Tecnologias: ... 🔗 Repositório
-
 💼 Experiência
 
 ERA Planejamento · Remoto · ~2 anos
